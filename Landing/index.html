@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Yuno is your personal platform for tracking time, building habits and reaching your goals."
+    />
+    <meta name="theme-color" content="#07070f" />
+    <title>Yuno — Track everything you do</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-i="0">
+    <div class="bg" aria-hidden="true">
+      <div class="wave w1"></div>
+      <div class="wave w2"></div>
+      <div class="wave w3"></div>
+      <div class="glow" id="glow"></div>
+    </div>
+
+    <header id="hd">
+      <button class="logo" data-go="home" aria-label="Yuno — home">
+        <svg
+          viewBox="0 0 54 54"
+          fill="none"
+          stroke="#6c5ef8"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <g class="ring">
+            <path d="M44 27a17 17 0 1 1-10-15.5" />
+            <path d="M36 27a9 9 0 1 1-5.5-8.3" />
+          </g>
+          <circle cx="27" cy="27" r="2.5" fill="#6c5ef8" />
+          <path d="M27 27 43 11M43 11v-6M43 11h6M38 6l5 5M48 16l-5-5" />
+        </svg>
+        <span>Yuno</span>
+      </button>
+
+      <button
+        class="burger"
+        id="burger"
+        aria-label="Menu"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <i></i><i></i><i></i>
+      </button>
+
+      <nav id="nav">
+        <button class="link" data-go="features">Features</button>
+        <button class="link" data-go="about">About</button>
+        <button class="pill" data-go="start">Get Started</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="screen active" id="home">
+        <h1 data-a style="--d: 0">Yuno</h1>
+        <p class="tag" data-a style="--d: 1">Track everything you do.</p>
+        <p class="lead" data-a style="--d: 2">
+          Your personal platform for tracking time, building habits and reaching
+          your goals.
+        </p>
+        <button class="cta" data-a style="--d: 3" data-go="start">
+          <span>Get Started</span>
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </button>
+        <button class="scroll" data-next aria-label="Next screen">
+          <span class="mouse"></span>
+          <svg
+            width="22"
+            height="14"
+            viewBox="0 0 22 14"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M4 3l7 7 7-7" />
+          </svg>
+        </button>
+      </section>
+
+      <section class="screen top" id="features">
+        <h2 data-a style="--d: 0">One place for your whole day</h2>
+        <p class="sub" data-a style="--d: 1">
+          Start a timer, check off a habit, move a goal forward. Everything
+          stays in sync.
+        </p>
+        <div class="grid">
+          <article class="card" data-a style="--d: 2">
+            <div class="ic">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="13" r="8" />
+                <path d="M12 9v4l2.5 2M9 2h6" />
+              </svg>
+            </div>
+            <h3>Time tracking</h3>
+            <p>Start a timer in one tap and see where every hour goes.</p>
+          </article>
+          <article class="card" data-a style="--d: 3">
+            <div class="ic">
+              <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" /></svg>
+            </div>
+            <h3>Habits</h3>
+            <p>Build streaks with daily check-ins and gentle reminders.</p>
+          </article>
+          <article class="card" data-a style="--d: 4">
+            <div class="ic">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="4.5" />
+                <circle cx="12" cy="12" r=".8" />
+              </svg>
+            </div>
+            <h3>Goals</h3>
+            <p>Break a big goal into steps and track progress toward it.</p>
+          </article>
+          <article class="card" data-a style="--d: 5">
+            <div class="ic">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
+              </svg>
+            </div>
+            <h3>Insights</h3>
+            <p>Weekly reports show what works and what to change.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="screen" id="about">
+        <h2 data-a style="--d: 0">Built to keep you moving</h2>
+        <p class="sub" data-a style="--d: 1">
+          Yuno turns scattered notes, timers and to-do lists into one clear view
+          of your progress. It works on your phone, tablet and computer.
+        </p>
+        <div class="stats" data-a style="--d: 2">
+          <div>
+            <b><span data-count="3">3</span></b
+            ><span>tools in one app</span>
+          </div>
+          <div>
+            <b><span data-count="24">24</span>/7</b
+            ><span>synced across devices</span>
+          </div>
+          <div>
+            <b><span data-count="1">1</span> tap</b
+            ><span>to start tracking</span>
+          </div>
+        </div>
+        <button class="cta" data-a style="--d: 3" data-go="start">
+          <span>Get Started</span>
+        </button>
+      </section>
+
+      <section class="screen" id="start">
+        <h2 data-a style="--d: 0">Start tracking today</h2>
+        <p class="sub" data-a style="--d: 1">
+          Enter your email and we’ll send you a link to create your account.
+        </p>
+        <div class="signup" data-a style="--d: 2">
+          <input
+            id="email"
+            type="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            aria-label="Email"
+          />
+          <button class="cta" id="send"><span>Get Started</span></button>
+        </div>
+        <p class="msg" id="msg" role="status"></p>
+      </section>
+    </main>
+
+    <div class="dots" id="dots" role="tablist" aria-label="Screens"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
